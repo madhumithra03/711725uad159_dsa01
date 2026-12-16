@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:56:23Z",
+  "generated_at": "2026-12-16T08:59:58Z",
   "installation_id": "82baff45-e7d2-40ac-bf2a-081a359e0ddc",
   "integrity_flags": [],
-  "log_head_hash": "14e656306078cbf94bb37f8b9a724e94f4c2fa81b88539000389c016bcc9a216",
-  "log_head_seq": 99,
-  "previous_commit": "ef551c51842d60f44745b4cb57123883a3205e7b",
-  "previous_snapshot_hash": "452372521777398323cd54817a65c4d32d02095e8ac4e22c44cef1326ce88349",
+  "log_head_hash": "7e760d7e1cc071674731f0c29b9dd755add32578a84d3af0bbcdb7dca925e69e",
+  "log_head_seq": 109,
+  "previous_commit": "2b02290e4b599d20a90beb52d8ad1b1e5d259192",
+  "previous_snapshot_hash": "2b4fa57a7a9eee3431c47350cd21e696662c685c69f9814c51bc8d60dd573725",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "86e44a93-dfd2-4f0a-8316-b8bd8f8442e3",
+  "snapshot_id": "18534eb9-b4e8-45c7-8637-fe6698c2b3e6",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -417,7 +417,7 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -426,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -681,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 300
+    "xp_total": 301
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
